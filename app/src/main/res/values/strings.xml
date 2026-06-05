@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Vision Lab</string>
+    <string name="main_title">Trung tâm xử lý ảnh</string>
+    <string name="main_description">Chọn một tác vụ để bắt đầu. Trải nghiệm đã được tối ưu gọn gàng và hiện đại.</string>
+    <string name="open_face_detection">Khởi chạy phát hiện khuôn mặt</string>
+    <string name="open_shadow_removal">Khử bóng tài liệu</string>
+    <string name="shadow_title">Làm sáng bóng tài liệu</string>
+    <string name="shadow_description">Tải ảnh tài liệu, sau đó áp dụng bộ lọc để giảm bóng và tăng độ rõ nét.</string>
+    <string name="load_image">Chọn ảnh</string>
+    <string name="apply_filter">Xử lý ảnh</string>
+    <string name="face_title">Phát hiện khuôn mặt trực tiếp</string>
+    <string name="face_description">Hướng camera vào khuôn mặt để xem kết quả nhận diện theo thời gian thực.</string>
+    <string name="selected_image">Ảnh tài liệu đã chọn</string>
+    <string name="no_image_loaded">Vui lòng chọn ảnh trước khi xử lý.</string>
+    <string name="image_load_failed">Không thể mở ảnh đã chọn.</string>
+    <string name="image_filter_failed">Không thể hoàn tất xử lý ảnh.</string>
+    <string name="image_filter_running">Đang xử lý...</string>
+    <string name="image_filter_ready">Ảnh đã được xử lý.</string>
+    <string name="image_loaded">Đã tải ảnh thành công.</string>
+    <string name="opencv_load_failed">Khởi tạo OpenCV thất bại.</string>
+    <string name="cascade_load_failed">Không tải được bộ phân loại khuôn mặt.</string>
+    <string name="camera_permission_denied">Bạn đã từ chối quyền camera, không thể bắt đầu nhận diện.</string>
+    <string name="face_count_template">Số khuôn mặt: %1$d</string>
+    <string name="face_hint">Đang chạy xem trước camera.</string>
+    <string name="face_using_back_camera">Không có camera trước. Đang dùng camera sau.</string>
+</resources>
